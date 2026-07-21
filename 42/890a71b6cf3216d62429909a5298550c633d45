@@ -1,0 +1,21 @@
+.github/workflows/ci.yaml
+  s_db18659c883b9a::t_bf6fad779e577b 1-28
+pubspec.lock
+  s_db18659c883b9a::t_09e1327bbb448b 4-35,60-91,108-131,140-179,188-203,214-277,302,305-306,309,334-357,366-429,435-458,483-490,507-514,523-546,563-610
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "42890a71b6cf3216d62429909a5298550c633d45",
+  "prompts": {},
+  "sessions": {
+    "s_db18659c883b9a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9764ddb5-e66b-4113-a22f-00dbb36e4caa",
+        "model": "unknown"
+      },
+      "human_author": "Andrii K <andrii.komarychev@gmail.com>"
+    }
+  }
+}
