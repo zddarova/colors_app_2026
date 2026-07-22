@@ -1,4 +1,6 @@
 {
   "@@locale": "en",
-  "helloThere": "Hello there"
+  "helloThere": "Hello there",
+  "history": "History",
+  "noColorsYet": "No colors yet"
 }

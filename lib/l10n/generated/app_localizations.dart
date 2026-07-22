@@ -99,6 +99,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Hello there'**
   String get helloThere;
+
+  /// No description provided for @history.
+  ///
+  /// In en, this message translates to:
+  /// **'History'**
+  String get history;
+
+  /// No description provided for @noColorsYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No colors yet'**
+  String get noColorsYet;
 }
 
 class _AppLocalizationsDelegate

@@ -10,4 +10,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get helloThere => 'Hello there';
+
+  @override
+  String get history => 'History';
+
+  @override
+  String get noColorsYet => 'No colors yet';
 }
