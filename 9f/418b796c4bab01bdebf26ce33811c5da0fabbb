@@ -1,0 +1,23 @@
+lib/l10n/generated/app_localizations.dart
+  s_db18659c883b9a::t_920fc4d39c1395 102-113
+lib/l10n/generated/app_localizations_en.dart
+  s_db18659c883b9a::t_ae89cadba7b699 13-18
+lib/l10n/app_en.arb
+  s_db18659c883b9a::t_7be6e2848c9786 3-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "9f418b796c4bab01bdebf26ce33811c5da0fabbb",
+  "prompts": {},
+  "sessions": {
+    "s_db18659c883b9a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9764ddb5-e66b-4113-a22f-00dbb36e4caa",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Andrii K <andrii.komarychev@gmail.com>"
+    }
+  }
+}
