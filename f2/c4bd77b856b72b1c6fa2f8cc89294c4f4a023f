@@ -1,0 +1,25 @@
+lib/app.dart
+  s_db18659c883b9a::t_70d7b2d7486a79 1-19
+lib/main.dart
+  s_db18659c883b9a::t_41f3c822c168e1 1,5
+lib/ui/color_contrast.dart
+  s_db18659c883b9a::t_6001e4684472c2 1-14
+lib/ui/color_generator_page.dart
+  s_db18659c883b9a::t_765af707029bef 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "f2c4bd77b856b72b1c6fa2f8cc89294c4f4a023f",
+  "prompts": {},
+  "sessions": {
+    "s_db18659c883b9a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9764ddb5-e66b-4113-a22f-00dbb36e4caa",
+        "model": "unknown"
+      },
+      "human_author": "Andrii K <andrii.komarychev@gmail.com>"
+    }
+  }
+}
