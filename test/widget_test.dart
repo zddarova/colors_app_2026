@@ -1,30 +1,45 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
+import 'dart:math';
 
+import 'package:colors_app_2026/data/random_color_generator.dart';
+import 'package:colors_app_2026/l10n/generated/app_localizations.dart';
+import 'package:colors_app_2026/ui/color_generator_page.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:colors_app_2026/main.dart';
-
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  const fixedSeed = 7;
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+  Widget buildApp() {
+    return MaterialApp(
+      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      supportedLocales: AppLocalizations.supportedLocales,
+      home: ColorGeneratorPage(
+        generator: RandomColorGenerator(random: Random(fixedSeed)),
+      ),
+    );
+  }
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
+  Color? backgroundOf(WidgetTester tester) {
+    final decoration = tester
+        .widget<AnimatedContainer>(find.byType(AnimatedContainer))
+        .decoration;
+
+    return decoration is BoxDecoration ? decoration.color : null;
+  }
+
+  testWidgets('shows the greeting in the center', (tester) async {
+    await tester.pumpWidget(buildApp());
+
+    expect(find.text('Hello there'), findsOneWidget);
+  });
+
+  testWidgets('changes the background color when tapped', (tester) async {
+    await tester.pumpWidget(buildApp());
+    final initial = backgroundOf(tester);
+
+    await tester.tap(find.byType(AnimatedContainer));
     await tester.pump();
 
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+    expect(backgroundOf(tester), isNot(initial));
   });
 }
