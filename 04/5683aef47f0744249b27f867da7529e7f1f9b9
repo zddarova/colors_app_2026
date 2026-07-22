@@ -1,0 +1,21 @@
+lib/l10n/app_en.arb
+  s_db18659c883b9a::t_b5b30f3e3d9c9b 1-4
+pubspec.yaml
+  s_db18659c883b9a::t_649e31aa0e21fe 33-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "045683aef47f0744249b27f867da7529e7f1f9b9",
+  "prompts": {},
+  "sessions": {
+    "s_db18659c883b9a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9764ddb5-e66b-4113-a22f-00dbb36e4caa",
+        "model": "unknown"
+      },
+      "human_author": "Andrii K <andrii.komarychev@gmail.com>"
+    }
+  }
+}
