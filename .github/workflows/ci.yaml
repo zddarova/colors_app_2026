@@ -18,11 +18,17 @@ jobs:
       - name: Install dependencies
         run: flutter pub get
 
+      - name: Generate localizations
+        run: flutter gen-l10n
+
       - name: Verify formatting
         run: dart format --set-exit-if-changed .
 
-      - name: Analyze (solid_lints)
+      - name: Analyze
         run: flutter analyze
+
+      - name: Lint (solid_lints / custom_lint)
+        run: dart run custom_lint
 
       - name: Run tests
         run: flutter test
