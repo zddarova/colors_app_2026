@@ -1,3 +1,7 @@
 
 # FVM Version Cache
 .fvm/
+
+# Dart/Flutter tooling
+.dart_tool/
+build/
