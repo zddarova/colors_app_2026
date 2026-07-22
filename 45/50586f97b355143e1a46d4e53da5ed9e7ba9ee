@@ -1,0 +1,27 @@
+lib/ui/color_generator_controller.dart
+  s_db18659c883b9a::t_0b22439f3af1f0 1-37
+lib/ui/color_generator_page.dart
+  s_db18659c883b9a::t_e2b24079843424 3-5,9-10,25-27,31-37,39-52,54-74,78-83,85-91
+lib/ui/color_history_sheet.dart
+  s_db18659c883b9a::t_5c40717240b9c6 1-79
+test/color_generator_controller_test.dart
+  s_db18659c883b9a::t_36880f765a2d0d 1-60
+test/widget_test.dart
+  s_db18659c883b9a::t_ae1a2342b97a85 6,12,26,42,47-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "4550586f97b355143e1a46d4e53da5ed9e7ba9ee",
+  "prompts": {},
+  "sessions": {
+    "s_db18659c883b9a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9764ddb5-e66b-4113-a22f-00dbb36e4caa",
+        "model": "unknown"
+      },
+      "human_author": "Andrii K <andrii.komarychev@gmail.com>"
+    }
+  }
+}
