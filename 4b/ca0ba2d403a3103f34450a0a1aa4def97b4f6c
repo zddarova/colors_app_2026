@@ -1,0 +1,19 @@
+.github/workflows/ci.yaml
+  s_db18659c883b9a::t_e729e2e9c3c368 21-23,27,30-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "4bca0ba2d403a3103f34450a0a1aa4def97b4f6c",
+  "prompts": {},
+  "sessions": {
+    "s_db18659c883b9a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9764ddb5-e66b-4113-a22f-00dbb36e4caa",
+        "model": "unknown"
+      },
+      "human_author": "Andrii K <andrii.komarychev@gmail.com>"
+    }
+  }
+}
