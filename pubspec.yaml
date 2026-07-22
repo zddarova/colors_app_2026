@@ -33,11 +33,9 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   intl: ^0.20.2
-  flutter_localizations:
-    sdk: flutter
-  intl: ^0.20.2
 
 dev_dependencies:
+  custom_lint: ^0.8.1
   flutter_test:
     sdk: flutter
 
@@ -84,3 +82,6 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+
+
+  generate: true
