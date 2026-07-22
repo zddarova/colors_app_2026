@@ -1,0 +1,21 @@
+test/random_color_generator_test.dart
+  s_db18659c883b9a::t_a4055304ff8887 1-38
+test/widget_test.dart
+  s_db18659c883b9a::t_c8e6563118a946 1,3-5,10-34,36-38,40,43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "e1470c92f453c72736b4e529d96b35bc9baaea7a",
+  "prompts": {},
+  "sessions": {
+    "s_db18659c883b9a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9764ddb5-e66b-4113-a22f-00dbb36e4caa",
+        "model": "unknown"
+      },
+      "human_author": "Andrii K <andrii.komarychev@gmail.com>"
+    }
+  }
+}
